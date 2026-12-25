@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.7",
-  "sha256": "8bae57cc8e153ece6a3a88aaa5c1f791190b37666c698a002cb16058b6339783",
-  "notes": "Neuf nouveaux widgets : appui long sur un onglet, puis « Ajouter un widget »."
+  "versionCode": 15,
+  "versionName": "1.7.1",
+  "sha256": "cfe622f9958391969a016e2f47c873bfc87f335b54650e41b66e932e087589aa",
+  "notes": "Les touches Vol et Ch sont maintenant à côté des flèches."
 }

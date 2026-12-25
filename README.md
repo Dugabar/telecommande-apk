@@ -2,7 +2,7 @@
 
 Application Android qui remplace, par le Wi-Fi, la télécommande d'un décodeur TV Orange UHD et d'une TV LG webOS.
 
-**[Télécharger telecommande.apk](https://github.com/Dugabar/telecommande-apk/raw/main/telecommande.apk)** (version 1.7, Android 8 ou plus récent)
+**[Télécharger telecommande.apk](https://github.com/Dugabar/telecommande-apk/raw/main/telecommande.apk)** (version 1.7.1, Android 8 ou plus récent)
 
 ## Installer
 
@@ -24,4 +24,4 @@ Dix widgets sont disponibles : télécommande simple ou complète, flèches, pav
 
 L'application ne communique qu'avec les appareils du réseau local, avec GitHub pour ses mises à jour et avec [XML TV Fr](https://xmltvfr.fr) pour le programme TV, dont les images viennent des sites qu'il indique. La commande vocale passe par la reconnaissance vocale du téléphone. L'état des appels n'est lu que si tu actives la coupure du son, et rien n'en est envoyé. Elle n'est affiliée ni à Orange ni à LG.
 
-SHA-256 : `8bae57cc8e153ece6a3a88aaa5c1f791190b37666c698a002cb16058b6339783`
+SHA-256 : `cfe622f9958391969a016e2f47c873bfc87f335b54650e41b66e932e087589aa`
