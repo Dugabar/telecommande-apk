@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.5",
-  "sha256": "4e032926a07c5408e5a13bad2980f48c3e46d59e606110c72bd71d1f779457f3",
-  "notes": "Nouveau : l'image de chaque émission dans le programme TV."
+  "versionCode": 10,
+  "versionName": "1.6",
+  "sha256": "e9888af77ab67ea8614de16616c080b4917be4aed08de83947d4d34be4a77559",
+  "notes": "Programme TV : la deuxième partie de soirée, et une centaine de chaînes en plus."
 }
