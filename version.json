@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6",
-  "sha256": "e9888af77ab67ea8614de16616c080b4917be4aed08de83947d4d34be4a77559",
-  "notes": "Programme TV : la deuxième partie de soirée, et une centaine de chaînes en plus."
+  "versionCode": 11,
+  "versionName": "1.6.1",
+  "sha256": "bf4d358c2d0e36ef2497571af8da1e40c371564a460db9e648eb2258a1c39eb7",
+  "notes": "Favoris : les boutons Annuler et Valider sont maintenant en haut."
 }
