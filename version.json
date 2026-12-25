@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.3",
-  "sha256": "4496c8b43642708763a68e1f465a067c8bce053c027bb6217f441babe24559a1",
-  "notes": "L'application se met maintenant à jour toute seule."
+  "versionCode": 8,
+  "versionName": "1.4",
+  "sha256": "0a9793210a90d56c6364b2f195fe9d5587c88e2994f81769378191ca7b6eab77",
+  "notes": "Nouveau : programme TV, commande vocale, ambiances, minuterie d'arrêt, et son de la TV coupé pendant un appel."
 }
