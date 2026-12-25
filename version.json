@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.6.1",
-  "sha256": "bf4d358c2d0e36ef2497571af8da1e40c371564a460db9e648eb2258a1c39eb7",
-  "notes": "Favoris : les boutons Annuler et Valider sont maintenant en haut."
+  "versionCode": 12,
+  "versionName": "1.6.2",
+  "sha256": "6416ae1cb77019d9a9d14281a45b98fbe3d3650f3bcccc7fa34fb703e20ef21a",
+  "notes": "Relecture complète : une dizaine de corrections de bugs et de sécurité."
 }
