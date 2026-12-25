@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.6.2",
-  "sha256": "6416ae1cb77019d9a9d14281a45b98fbe3d3650f3bcccc7fa34fb703e20ef21a",
-  "notes": "Relecture complète : une dizaine de corrections de bugs et de sécurité."
+  "versionCode": 13,
+  "versionName": "1.6.3",
+  "sha256": "c54f2d1e698a362880cf9cf1e9c4e2c987a59dced5ee4e4115dcc95424abbef1",
+  "notes": "Les mises à jour se cherchent maintenant à chaque ouverture, sans passer par le menu."
 }
