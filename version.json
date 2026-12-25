@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.4",
-  "sha256": "0a9793210a90d56c6364b2f195fe9d5587c88e2994f81769378191ca7b6eab77",
-  "notes": "Nouveau : programme TV, commande vocale, ambiances, minuterie d'arrêt, et son de la TV coupé pendant un appel."
+  "versionCode": 9,
+  "versionName": "1.5",
+  "sha256": "4e032926a07c5408e5a13bad2980f48c3e46d59e606110c72bd71d1f779457f3",
+  "notes": "Nouveau : l'image de chaque émission dans le programme TV."
 }
