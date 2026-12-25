@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.6.3",
-  "sha256": "c54f2d1e698a362880cf9cf1e9c4e2c987a59dced5ee4e4115dcc95424abbef1",
-  "notes": "Les mises à jour se cherchent maintenant à chaque ouverture, sans passer par le menu."
+  "versionCode": 14,
+  "versionName": "1.7",
+  "sha256": "8bae57cc8e153ece6a3a88aaa5c1f791190b37666c698a002cb16058b6339783",
+  "notes": "Neuf nouveaux widgets : appui long sur un onglet, puis « Ajouter un widget »."
 }
