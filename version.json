@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.8",
-  "sha256": "83fa2e97e88d2feefc4f8ab73b3a5e0c3b699644074bb417e97cf1b856bc6214",
-  "notes": "Cinq nouveaux widgets : émissions en cours, films du soir, minuterie, widget à composer et bouton unique."
+  "versionCode": 17,
+  "versionName": "1.9",
+  "sha256": "d6384a1f837be6eb544151440c59979baf3e4784f10f6c978b402a7c5816e526",
+  "notes": "Programmation : choisis une chaîne, un jour et une heure, la TV s'allume dessus. Les nouvelles versions te sont maintenant proposées."
 }
